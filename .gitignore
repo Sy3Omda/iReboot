@@ -1,0 +1,29 @@
+# Local credentials; keep the public template.
+.env
+.env.*
+!/.env.example
+
+# Python environments, caches, and build output.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# iReboot runtime files.
+/logs/
+/.ireboot.lock
+
+# Local editor and OS files.
+.idea/
+.vscode/
+*.swp
+.DS_Store
