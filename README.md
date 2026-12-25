@@ -76,3 +76,5 @@ systemctl --user list-timers ireboot.timer
 Check the `NEXT` column. To change the schedule, edit `.env` and rerun the installer. To stop the schedule, run `systemctl --user disable --now ireboot.timer`. Starting `ireboot.service` directly requests a real restart.
 
 Keep the machine on and connected to the router. For headless runs after logout or host reboot, you may need `loginctl enable-linger "$USER"`. An active calendar timer may run after the machine wakes from sleep. View service output with `journalctl --user -u ireboot.service -n 50`.
+
+Made with ❤️ by [Sy3Omda](https://github.com/Sy3Omda).
